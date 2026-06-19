@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Test & coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Docker
+postgres_data/
